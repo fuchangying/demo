@@ -1,0 +1,27 @@
+2025-09-16 21:03:22.954 [main] INFO  com.example.Application - Starting Application using Java 11.0.23 on DESKTOP-IIUOOTU with PID 25844 (E:\Java\demo-everything\target\classes started by hanandong in E:\Java\demo-everything)
+2025-09-16 21:03:22.955 [main] DEBUG com.example.Application - Running with Spring Boot v2.7.13, Spring v5.3.28
+2025-09-16 21:03:22.955 [main] INFO  com.example.Application - The following 1 profile is active: "dev"
+2025-09-16 21:03:23.454 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-09-16 21:03:23.460 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-16 21:03:23.461 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-16 21:03:23.461 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.76]
+2025-09-16 21:03:23.542 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/demo] - Initializing Spring embedded WebApplicationContext
+2025-09-16 21:03:23.542 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 560 ms
+2025-09-16 21:03:23.730 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-16 21:03:23.741 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/demo'
+2025-09-16 21:03:23.748 [main] INFO  com.example.Application - Started Application in 1.274 seconds (JVM running for 1.948)
+2025-09-16 21:03:46.252 [main] INFO  com.example.Application - Starting Application using Java 11.0.23 on DESKTOP-IIUOOTU with PID 21268 (E:\Java\demo-everything\target\classes started by hanandong in E:\Java\demo-everything)
+2025-09-16 21:03:46.254 [main] DEBUG com.example.Application - Running with Spring Boot v2.7.13, Spring v5.3.28
+2025-09-16 21:03:46.254 [main] INFO  com.example.Application - The following 1 profile is active: "dev"
+2025-09-16 21:03:46.661 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-09-16 21:03:46.665 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-16 21:03:46.665 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-16 21:03:46.665 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.76]
+2025-09-16 21:03:46.716 [main] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/demo] - Initializing Spring embedded WebApplicationContext
+2025-09-16 21:03:46.716 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 441 ms
+2025-09-16 21:03:46.880 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-16 21:03:46.893 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path '/demo'
+2025-09-16 21:03:46.900 [main] INFO  com.example.Application - Started Application in 0.901 seconds (JVM running for 1.452)
+2025-09-16 21:13:05.862 [http-nio-8080-exec-4] INFO  o.a.c.c.ContainerBase.[Tomcat].[localhost].[/demo] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-16 21:13:05.863 [http-nio-8080-exec-4] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-16 21:13:05.863 [http-nio-8080-exec-4] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms

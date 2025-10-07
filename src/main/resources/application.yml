@@ -1,0 +1,34 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /demo
+
+spring:
+  application:
+    name: demo-everything
+  profiles:
+    active: dev
+
+# 日志配置
+logging:
+  config: classpath:log4j2-spring.xml
+  file:
+    path: ./logs
+
+---
+# 开发环境配置
+spring:
+  config:
+    activate:
+      on-profile: dev
+logging:
+  config: classpath:log4j2-dev.xml
+
+---
+# 生产环境配置  
+spring:
+  config:
+    activate:
+      on-profile: prod
+logging:
+  config: classpath:log4j2-prod.xml
